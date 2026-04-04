@@ -141,9 +141,7 @@ Power BI – Dashboard & Visualization
 -How to structure an end-to-end data analytics project
 
 ---
+Rahul Chowdhary
+LinkedIn : www.linkedin.com/in/rahul-chowdhary-715bb2236
 
-## ✨ Author
-**Nidhi Devrani**  
-- 📧 nidhidevrani01@gmail.com  
-- 🔗 [LinkedIn](https://www.linkedin.com/in/nidhidevrani/)  
 
