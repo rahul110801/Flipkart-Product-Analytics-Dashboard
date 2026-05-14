@@ -142,6 +142,6 @@ Power BI – Dashboard & Visualization
 
 ---
 Rahul Chowdhary
-LinkedIn : www.linkedin.com/in/rahul-chowdhary-715bb2236
+LinkedIn : www.linkedin.com/in/rahul-chowdhary-analyst11
 
 
